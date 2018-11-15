@@ -1,0 +1,1 @@
+Welcome to the platinium eventos panama s.a es una tienda d eventos donde podemos presentar una serie de productos para el sector de actos cultulares vailes de graduaciones matrimonios quince años bautizos todo tipos de eventos y celebraciones a nivel nacional e internacional. 
